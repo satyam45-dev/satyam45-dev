@@ -39,17 +39,22 @@ open_to:   SDE roles · India / remote
   <a href="https://crossread-app.vercel.app/"><img src="./assets/card-crossread.svg" width="49%" alt="Crossread: an agent that answers questions across Jira, Notion and Gmail with citations" /></a>
   <a href="https://drawlet.vercel.app/"><img src="./assets/card-drawlet.svg" width="49%" alt="Drawlet: a shared whiteboard with an assistant that draws" /></a>
 </p>
-<p align="center">
-  <a href="https://nexusai-psi-eight.vercel.app/"><img src="./assets/card-nexusai.svg" width="49%" alt="NexusAI: ask your papers, videos and web pages anything" /></a>
-  <a href="https://satyam-phi.vercel.app/projects"><img src="./assets/card-more.svg" width="49%" alt="Four more projects on the portfolio: Blitz, Multimart, WorkWave, TechTok" /></a>
-</p>
 <p align="center"><sub>
-  source: <a href="https://github.com/satyam45-dev/crossread">crossread</a> · <a href="https://github.com/satyam45-dev/drawlet">drawlet</a> · <a href="https://github.com/satyam45-dev/nexusai">nexusai</a> · <a href="https://github.com/satyam45-dev/blitz">blitz</a> · <a href="https://github.com/satyam45-dev/multimart">multimart</a> · <a href="https://github.com/satyam45-dev/workwave">workwave</a> · <a href="https://github.com/satyam45-dev/techtok">techtok</a>
+  source: <a href="https://github.com/satyam45-dev/crossread">crossread</a> · <a href="https://github.com/satyam45-dev/drawlet">drawlet</a> · more on the <a href="https://satyam-phi.vercel.app/projects">portfolio</a>
 </sub></p>
 
 ## `$ cat stack.txt`
 
-<p align="center"><img src="./assets/stack.svg" width="100%" alt="Stack: Go, Python, TypeScript, C++; gRPC, Django REST, Express; PostgreSQL with pgvector, Redis, MongoDB, Pinecone; GCP Cloud Run, Pub/Sub, Docker; Next.js, React; Flutter; OpenAI, LangGraph" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,python,ts,cpp&theme=dark" alt="Go, Python, TypeScript, C++" /><br />
+  <img src="https://skillicons.dev/icons?i=django,express,postgres,redis,mongodb&theme=dark" alt="Django, Express, PostgreSQL, Redis, MongoDB" /><br />
+  <img src="https://skillicons.dev/icons?i=gcp,docker,vercel,linux,git&theme=dark" alt="GCP, Docker, Vercel, Linux, Git" /><br />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter&theme=dark" alt="Next.js, React, Tailwind, Flutter" />
+</p>
+
+## `$ ./prod-incident.sh --on-call`
+
+<p align="center"><img src="./assets/battle.svg" width="100%" alt="Pixel battle: SATYAM's laptop uses GOROUTINE and ROLLBACK to defeat a wild PROD_BUG and gains 1813 XP" /></p>
 
 ## `$ tail -f activity.log`
 
