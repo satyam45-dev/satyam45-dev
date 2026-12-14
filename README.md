@@ -35,51 +35,28 @@ open_to:   SDE roles · India / remote
 
 ## `$ ls ~/projects --featured`
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://crossread-app.vercel.app/"><img src="https://satyam-phi.vercel.app/projects/crossread.jpg" alt="Crossread" /></a>
-      <h3><a href="https://github.com/satyam45-dev/crossread">Crossread</a></h3>
-      An agent that answers questions across Jira, Notion and Gmail with citations. One Go binary, one Postgres; 16 tools, and every write waits for a human.
-      <br /><br />
-      <code>Go</code> <code>pgvector</code> <code>River</code> <code>Next.js</code>
-      <br /><br />
-      <a href="https://crossread-app.vercel.app/">live</a> · <a href="https://github.com/satyam45-dev/crossread">source</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://drawlet.vercel.app/"><img src="https://satyam-phi.vercel.app/projects/drawlet.jpg" alt="Drawlet" /></a>
-      <h3><a href="https://github.com/satyam45-dev/drawlet">Drawlet</a></h3>
-      A shared whiteboard with an assistant that draws. Share a room code and sketch live; ask for a system diagram, then accept or tweak it.
-      <br /><br />
-      <code>Next.js</code> <code>WebSockets</code> <code>Postgres</code> <code>OpenAI</code>
-      <br /><br />
-      <a href="https://drawlet.vercel.app/">live</a> · <a href="https://github.com/satyam45-dev/drawlet">source</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://nexusai-psi-eight.vercel.app/"><img src="https://satyam-phi.vercel.app/projects/nexusai.jpg" alt="NexusAI" /></a>
-      <h3><a href="https://github.com/satyam45-dev/nexusai">NexusAI</a></h3>
-      Ask your papers, videos and web pages anything. A manager agent hands work to planner, retriever and research agents, with live co-editing.
-      <br /><br />
-      <code>Next.js</code> <code>LangGraph</code> <code>Pinecone</code> <code>MongoDB</code>
-      <br /><br />
-      <a href="https://nexusai-psi-eight.vercel.app/">live</a> · <a href="https://github.com/satyam45-dev/nexusai">source</a>
-    </td>
-  </tr>
-</table>
-
-<sub>Also on the <a href="https://satyam-phi.vercel.app/projects">portfolio</a>: Blitz, Multimart, WorkWave and TechTok.</sub>
+<p align="center">
+  <a href="https://crossread-app.vercel.app/"><img src="./assets/card-crossread.svg" width="49%" alt="Crossread: an agent that answers questions across Jira, Notion and Gmail with citations" /></a>
+  <a href="https://drawlet.vercel.app/"><img src="./assets/card-drawlet.svg" width="49%" alt="Drawlet: a shared whiteboard with an assistant that draws" /></a>
+</p>
+<p align="center">
+  <a href="https://nexusai-psi-eight.vercel.app/"><img src="./assets/card-nexusai.svg" width="49%" alt="NexusAI: ask your papers, videos and web pages anything" /></a>
+  <a href="https://satyam-phi.vercel.app/projects"><img src="./assets/card-more.svg" width="49%" alt="Four more projects on the portfolio: Blitz, Multimart, WorkWave, TechTok" /></a>
+</p>
+<p align="center"><sub>
+  source: <a href="https://github.com/satyam45-dev/crossread">crossread</a> · <a href="https://github.com/satyam45-dev/drawlet">drawlet</a> · <a href="https://github.com/satyam45-dev/nexusai">nexusai</a> · <a href="https://github.com/satyam45-dev/blitz">blitz</a> · <a href="https://github.com/satyam45-dev/multimart">multimart</a> · <a href="https://github.com/satyam45-dev/workwave">workwave</a> · <a href="https://github.com/satyam45-dev/techtok">techtok</a>
+</sub></p>
 
 ## `$ cat stack.txt`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,python,ts,postgres,redis,django,gcp,docker,nextjs,react,flutter,git&perline=12&theme=dark" alt="Go, Python, TypeScript, PostgreSQL, Redis, Django, GCP, Docker, Next.js, React, Flutter, Git" />
-</p>
+<p align="center"><img src="./assets/stack.svg" width="100%" alt="Stack: Go, Python, TypeScript, C++; gRPC, Django REST, Express; PostgreSQL with pgvector, Redis, MongoDB, Pinecone; GCP Cloud Run, Pub/Sub, Docker; Next.js, React; Flutter; OpenAI, LangGraph" /></p>
 
 ## `$ tail -f activity.log`
 
-- Merged a [pull request](https://github.com/FlowiseAI/Flowise/pull/4729) into FlowiseAI (YC-backed): dark-mode UI consistency
-- ServiceNow **Certified Application Developer** ([verify](https://www.credly.com/badges/b8f4c583-51c3-4ac6-b304-d1aa8fec3a50/public_url)) and **Certified System Administrator** ([verify](https://www.credly.com/badges/6e593f92-48f0-4053-aaa2-9f0c00622fd9/public_url))
-- 400+ DSA problems across 25+ contests; LeetCode max rating 1813
+<p align="center"><img src="./assets/log.svg" width="100%" alt="Activity log: Crossread and Drawlet live; ServiceNow CAD and CSA certified; joined Travafa; FlowiseAI pull request merged; 400+ DSA problems, LeetCode max 1813" /></p>
+<p align="center"><sub>
+  verify: <a href="https://www.credly.com/badges/b8f4c583-51c3-4ac6-b304-d1aa8fec3a50/public_url">CAD</a> · <a href="https://www.credly.com/badges/6e593f92-48f0-4053-aaa2-9f0c00622fd9/public_url">CSA</a> · <a href="https://github.com/FlowiseAI/Flowise/pull/4729">FlowiseAI #4729</a> · <a href="https://codolio.com/profile/satyam45-dev">Codolio</a>
+</sub></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=satyam45-dev&background=14110D&border=3A3128&stroke=3A3128&ring=FFB23E&fire=FF5A1F&currStreakNum=F3EEE4&sideNums=F3EEE4&currStreakLabel=FFB23E&sideLabels=B5A996&dates=8A7F6E" alt="GitHub streak" />
@@ -89,4 +66,4 @@ open_to:   SDE roles · India / remote
   <img src="https://raw.githubusercontent.com/satyam45-dev/satyam45-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph eaten by a snake" />
 </p>
 
-<p align="center"><sub><code>&gt; shutdown -h now</code> · the snake refreshes every 12 hours</sub></p>
+<p align="center"><a href="mailto:satyam45.dev@gmail.com"><img src="./assets/footer.svg" width="100%" alt="shutdown -h now. Thanks for reading. Open to SDE roles: satyam45.dev@gmail.com" /></a></p>
