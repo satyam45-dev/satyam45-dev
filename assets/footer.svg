@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="120" viewBox="0 0 820 120" role="img" aria-label="Shutdown: thanks for reading. Open to SDE roles. satyam45.dev@gmail.com">
 <style>text{white-space:pre} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace} .s{font-family:-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}
-.in{opacity:0;animation:in .5s ease-out both} @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}}</style>
+
+</style>
 <rect x=".5" y=".5" width="819" height="119" rx="16" fill="#14110d" stroke="#3a3128"/>
 <text class="m" x="32" y="48" font-size="15" fill="#ffb23e">&gt; shutdown -h now</text>
 <text class="m" x="32" y="76" font-size="13" fill="#8a7f6e">thanks for reading. the snake above refreshes every 12 hours.</text>
