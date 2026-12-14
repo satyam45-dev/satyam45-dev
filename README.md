@@ -23,15 +23,7 @@
 
 ## `$ whoami`
 
-```yaml
-name:      Satyam
-role:      Software Developer Intern @ Travafa   # since Oct 2025, remote
-studying:  B.Tech CSE, IIIT Bhagalpur            # final year, CGPA 8.68
-builds:    [backend services, AI agents, full-stack web apps]
-daily:     [Go, gRPC, PostgreSQL + pgvector, Redis, GCP Pub/Sub, Next.js]
-certified: [ServiceNow CAD, ServiceNow CSA]
-open_to:   SDE roles · India / remote
-```
+<p align="center"><img src="./assets/whoami.svg" width="100%" alt="neofetch: B.Tech CSE at IIIT Bhagalpur (2027), SDE Intern at Travafa since Oct 2025, CGPA 8.68, Go, Python, TypeScript, ServiceNow CAD and CSA, LeetCode max 1813, open to SDE roles" /></p>
 
 ## `$ ls ~/projects --featured`
 
@@ -52,16 +44,9 @@ open_to:   SDE roles · India / remote
   <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter&theme=dark" alt="Next.js, React, Tailwind, Flutter" />
 </p>
 
-## `$ ./prod-incident.sh --on-call`
+## `$ ./squash-bugs --before-deploy`
 
-<p align="center"><img src="./assets/battle.svg" width="100%" alt="Pixel battle: SATYAM's laptop uses GOROUTINE and ROLLBACK to defeat a wild PROD_BUG and gains 1813 XP" /></p>
-
-## `$ tail -f activity.log`
-
-<p align="center"><img src="./assets/log.svg" width="100%" alt="Activity log: Crossread and Drawlet live; ServiceNow CAD and CSA certified; joined Travafa; FlowiseAI pull request merged; 400+ DSA problems, LeetCode max 1813" /></p>
-<p align="center"><sub>
-  verify: <a href="https://www.credly.com/badges/b8f4c583-51c3-4ac6-b304-d1aa8fec3a50/public_url">CAD</a> · <a href="https://www.credly.com/badges/6e593f92-48f0-4053-aaa2-9f0c00622fd9/public_url">CSA</a> · <a href="https://github.com/FlowiseAI/Flowise/pull/4729">FlowiseAI #4729</a> · <a href="https://codolio.com/profile/satyam45-dev">Codolio</a>
-</sub></p>
+<p align="center"><img src="./assets/arcade.svg" width="100%" alt="Arcade: a ship shoots down 24 bug invaders, then ALL BUGS SQUASHED, deploy shipped" /></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=satyam45-dev&background=14110D&border=3A3128&stroke=3A3128&ring=FFB23E&fire=FF5A1F&currStreakNum=F3EEE4&sideNums=F3EEE4&currStreakLabel=FFB23E&sideLabels=B5A996&dates=8A7F6E" alt="GitHub streak" />
