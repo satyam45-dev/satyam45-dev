@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="SATYAM.SYS boot screen: software engineer, Go, AI, web">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="75%"><stop offset="0" stop-color="#2a2016"/><stop offset=".7" stop-color="#0d0b08"/></radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity=".025"/></pattern>
+</defs>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+  .t{font-size:56px;font-weight:700;letter-spacing:8px;fill:#ffd9a0}
+  .s{font-size:13px;letter-spacing:5px;fill:#c98a3a}
+  .ok{fill:#ffb23e} .k{fill:#f3eee4} .d{fill:#5c4a33} .v{fill:#7ed49a}
+  .l{opacity:0;animation:in .35s ease-out both}
+  .l text{font-size:15px}
+  .p{font-size:15px;fill:#ffb23e}
+  .c{animation:blink 1s steps(1) infinite}
+  .bar{transform-origin:200px 0;transform:scaleX(0);animation:fill 2.85s linear .3s both}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  @keyframes blink{50%{opacity:0}}
+  @keyframes fill{to{transform:scaleX(1)}}
+  @media (prefers-reduced-motion:reduce){.l,.bar{animation:none;opacity:1;transform:none}}
+</style>
+<rect width="960" height="340" rx="18" fill="url(#bg)"/>
+<rect width="960" height="340" rx="18" fill="url(#scan)"/>
+<text class="t" x="480.0" y="92" text-anchor="middle">SATYAM.SYS</text>
+<text class="s" x="480.0" y="124" text-anchor="middle">SOFTWARE ENGINEER · GO · AI · WEB</text>
+<rect x="200" y="146" width="560" height="166" fill="#14110d" fill-opacity=".6" stroke="#6b4a22" stroke-width="1.2"/>
+<g class="l" style="animation-delay:0.60s"><text x="232" y="182"><tspan class="ok">[ OK ]</tspan> <tspan class="k">crossread.agent</tspan> <tspan class="d">...............</tspan> <tspan class="v">16 tools</tspan></text></g>
+<g class="l" style="animation-delay:1.05s"><text x="232" y="206"><tspan class="ok">[ OK ]</tspan> <tspan class="k">drawlet.canvas</tspan> <tspan class="d">................</tspan> <tspan class="v">live</tspan></text></g>
+<g class="l" style="animation-delay:1.50s"><text x="232" y="230"><tspan class="ok">[ OK ]</tspan> <tspan class="k">projects.shipped</tspan> <tspan class="d">..............</tspan> <tspan class="v">7</tspan></text></g>
+<g class="l" style="animation-delay:1.95s"><text x="232" y="254"><tspan class="ok">[ OK ]</tspan> <tspan class="k">servicenow.certs</tspan> <tspan class="d">..............</tspan> <tspan class="v">CAD · CSA</tspan></text></g>
+<g class="l" style="animation-delay:2.40s"><text x="232" y="278"><tspan class="ok">[ OK ]</tspan> <tspan class="k">leetcode.max_rating</tspan> <tspan class="d">...........</tspan> <tspan class="v">1813</tspan></text></g>
+<g class="l" style="animation-delay:2.85s"><text class="p" x="232" y="308">&gt; ready<tspan class="c">_</tspan></text></g>
+<rect x="200" y="320" width="560" height="6" fill="none" stroke="#6b4a22"/>
+<rect class="bar" x="201" y="321" width="558" height="4" fill="#ffb23e"/>
+</svg>
