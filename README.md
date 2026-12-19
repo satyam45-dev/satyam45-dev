@@ -38,6 +38,7 @@
 ## `$ git log --merged upstream --author=satyam45-dev`
 
 <p align="center">
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7672"><img src="./assets/oss/3x-ui-7672.svg" width="100%" alt="MHSanaei/3x-ui #7672 merged: perf(db): drop two unused HWID indexes" /></a><br />
   <a href="https://github.com/MHSanaei/3x-ui/pull/7673"><img src="./assets/oss/3x-ui-7673.svg" width="100%" alt="MHSanaei/3x-ui #7673 merged: fix(sub): remove broken Sing-box import" /></a><br />
   <a href="https://github.com/FlowiseAI/Flowise/pull/4729"><img src="./assets/oss/Flowise-4729.svg" width="100%" alt="FlowiseAI/Flowise #4729 merged: fix: readable disabled tags in dark mode" /></a>
 </p>
