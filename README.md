@@ -38,8 +38,8 @@
 ## `$ git log --merged upstream --author=satyam45-dev`
 
 <p align="center">
-  <a href="https://github.com/MHSanaei/3x-ui/pull/7673"><img src="./assets/oss-3x-ui.svg" width="49%" alt="3x-ui pull request 7673, merged: removed the Sing-box import button that handed sing-box a profile it cannot read" /></a>
-  <a href="https://github.com/FlowiseAI/Flowise/pull/4729"><img src="./assets/oss-flowise.svg" width="49%" alt="Flowise pull request 4729, merged: made disabled tags readable in dark mode" /></a>
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7673"><img src="./assets/oss/3x-ui-7673.svg" width="100%" alt="MHSanaei/3x-ui #7673 merged: fix(sub): remove broken Sing-box import" /></a><br />
+  <a href="https://github.com/FlowiseAI/Flowise/pull/4729"><img src="./assets/oss/Flowise-4729.svg" width="100%" alt="FlowiseAI/Flowise #4729 merged: fix: readable disabled tags in dark mode" /></a>
 </p>
 
 ## `$ cat stack.txt`
