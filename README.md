@@ -37,10 +37,10 @@
 
 ## `$ git log --merged upstream --author=satyam45-dev`
 
-| Project | Merged PR |
-| --- | --- |
-| [3x-ui](https://github.com/MHSanaei/3x-ui) · ★ 51k · Go / React | [fix(sub): remove the Sing-box import button that imported a profile sing-box cannot read](https://github.com/MHSanaei/3x-ui/pull/7673) |
-| [Flowise](https://github.com/FlowiseAI/Flowise) · ★ 55k · TypeScript | [fix: improve tag visibility in dark mode when disabled](https://github.com/FlowiseAI/Flowise/pull/4729) |
+<p align="center">
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7673"><img src="./assets/oss-3x-ui.svg" width="49%" alt="3x-ui pull request 7673, merged: removed the Sing-box import button that handed sing-box a profile it cannot read" /></a>
+  <a href="https://github.com/FlowiseAI/Flowise/pull/4729"><img src="./assets/oss-flowise.svg" width="49%" alt="Flowise pull request 4729, merged: made disabled tags readable in dark mode" /></a>
+</p>
 
 ## `$ cat stack.txt`
 

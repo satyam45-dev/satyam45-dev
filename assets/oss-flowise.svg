@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="232" viewBox="0 0 400 232" role="img" aria-label="Flowise pull request 4729, merged: made disabled tags readable in dark mode">
+<style>text{white-space:pre} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace} .s{font-family:-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}
+
+</style>
+<rect x=".5" y=".5" width="399" height="231" rx="16" fill="#14110d" stroke="#3a3128"/>
+<text class="m" x="20" y="30" font-size="12" fill="#8a7f6e">~/oss/<tspan fill="#f3eee4">flowise</tspan></text>
+<circle cx="322" cy="26" r="4" fill="#7ed49a"/><text class="m" x="332" y="30" font-size="12" fill="#7ed49a">merged</text>
+<text class="s" x="20" y="66" font-size="22" font-weight="700" fill="#f3eee4">FlowiseAI/Flowise</text>
+<text class="m" x="20" y="88" font-size="12" fill="#8a7f6e">★ 55k · TypeScript · PR #4729</text>
+<text class="s" x="20" y="116" font-size="13.5" fill="#b5a996">Made disabled tags readable in dark mode in the</text>
+<text class="s" x="20" y="135" font-size="13.5" fill="#b5a996">Flowise UI.</text>
+<rect x="20" y="171" width="40" height="22" rx="11" fill="none" stroke="#ffb23e" stroke-opacity=".55"/><text class="m" x="29" y="186" font-size="12" fill="#ffb23e">fix</text>
+<rect x="68" y="171" width="54" height="22" rx="11" fill="none" stroke="#ffb23e" stroke-opacity=".55"/><text class="m" x="77" y="186" font-size="12" fill="#ffb23e">React</text>
+<rect x="130" y="171" width="32" height="22" rx="11" fill="none" stroke="#ffb23e" stroke-opacity=".55"/><text class="m" x="139" y="186" font-size="12" fill="#ffb23e">UI</text>
+<text class="m" x="20" y="214" font-size="12.5" fill="#7ed49a">▸ merged in 2 h by the maintainers</text>
+</svg>
