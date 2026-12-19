@@ -35,6 +35,13 @@
   source: <a href="https://github.com/satyam45-dev/crossread">crossread</a> · <a href="https://github.com/satyam45-dev/drawlet">drawlet</a> · more on the <a href="https://satyam45-dev.vercel.app/projects">portfolio</a>
 </sub></p>
 
+## `$ git log --merged upstream --author=satyam45-dev`
+
+| Project | Merged PR |
+| --- | --- |
+| [3x-ui](https://github.com/MHSanaei/3x-ui) · ★ 51k · Go / React | [fix(sub): remove the Sing-box import button that imported a profile sing-box cannot read](https://github.com/MHSanaei/3x-ui/pull/7673) |
+| [Flowise](https://github.com/FlowiseAI/Flowise) · ★ 55k · TypeScript | [fix: improve tag visibility in dark mode when disabled](https://github.com/FlowiseAI/Flowise/pull/4729) |
+
 ## `$ cat stack.txt`
 
 <p align="center">
