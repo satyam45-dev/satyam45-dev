@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render one merged-PR row for the README's contributions list.
 
-usage: scripts/oss_row.py <owner/repo> <pr> <stars like 51k> <title> <merged-in text>
+usage: scripts/oss_row.py <owner/repo> <pr> <stars like 51k> <title> <status, e.g. merged>
 writes assets/oss/<repo>-<pr>.svg and prints the README line to paste.
 """
 import html, sys
