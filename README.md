@@ -17,10 +17,6 @@
   <a href="mailto:satyam45.dev@gmail.com"><img src="https://img.shields.io/badge/Email-14110d?style=for-the-badge&logo=gmail&logoColor=ffb23e" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=satyam45-dev&label=profile%20views&color=ffb23e&style=flat-square&labelColor=14110d" alt="Profile views" />
-</p>
-
 ## `$ whoami`
 
 <p align="center"><img src="./assets/whoami.svg" width="100%" alt="neofetch: B.Tech CSE at IIIT Bhagalpur (2027), SDE Intern at Travafa since Oct 2025, CGPA 8.68, Go, Python, TypeScript, ServiceNow CAD and CSA, LeetCode max 1813, open to SDE roles" /></p>
