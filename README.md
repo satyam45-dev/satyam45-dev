@@ -37,8 +37,26 @@
 
 ## `$ git log --merged upstream --author=satyam45-dev`
 
+<p align="center"><sub>20 merged pull requests across 3x-ui, Fiber, FreshRSS, Dozzle, Miniflux and Flowise</sub></p>
+
 <p align="center">
-  <a href="https://github.com/MHSanaei/3x-ui/pull/7703"><img src="./assets/oss/3x-ui-7703.svg" width="100%" alt="MHSanaei/3x-ui #7703 merged: fix(vless): live-added users keep the inbound testseed" /></a><br />
+  <a href="https://github.com/gofiber/fiber/pull/5136"><img src="./assets/oss/fiber-5136.svg" width="100%" alt="gofiber/fiber #5136 merged: fix(client): no default Content-Type" /></a><br />
+  <a href="https://github.com/amir20/dozzle/pull/5948"><img src="./assets/oss/dozzle-5948.svg" width="100%" alt="amir20/dozzle #5948 merged: fix(cloud): return newest 100 log lines" /></a><br />
+  <a href="https://github.com/amir20/dozzle/pull/5940"><img src="./assets/oss/dozzle-5940.svg" width="100%" alt="amir20/dozzle #5940 merged: fix(logs): read zap dpanic as fatal" /></a><br />
+  <a href="https://github.com/miniflux/v2/pull/4816"><img src="./assets/oss/v2-4816.svg" width="100%" alt="miniflux/v2 #4816 merged: fix(rss): skip empty channel image URL" /></a><br />
+  <a href="https://github.com/miniflux/v2/pull/4814"><img src="./assets/oss/v2-4814.svg" width="100%" alt="miniflux/v2 #4814 merged: fix(urlcleaner): strip Readwise tracking" /></a><br />
+  <a href="https://github.com/amir20/dozzle/pull/5937"><img src="./assets/oss/dozzle-5937.svg" width="100%" alt="amir20/dozzle #5937 merged: fix(ui): 1 hour ago, not 60 minutes ago" /></a><br />
+  <a href="https://github.com/FreshRSS/FreshRSS/pull/9912"><img src="./assets/oss/FreshRSS-9912.svg" width="100%" alt="FreshRSS/FreshRSS #9912 merged: Stats: correct hours when DB tz is not UTC" /></a><br />
+  <a href="https://github.com/FreshRSS/FreshRSS/pull/9911"><img src="./assets/oss/FreshRSS-9911.svg" width="100%" alt="FreshRSS/FreshRSS #9911 merged: GReader API: decode enclosure URLs" /></a><br />
+  <a href="https://github.com/FreshRSS/FreshRSS/pull/9913"><img src="./assets/oss/FreshRSS-9913.svg" width="100%" alt="FreshRSS/FreshRSS #9913 merged: Fever API: report the latest refresh time" /></a><br />
+  <a href="https://github.com/gofiber/fiber/pull/5126"><img src="./assets/oss/fiber-5126.svg" width="100%" alt="gofiber/fiber #5126 merged: fix(redirect): keep query captures intact" /></a><br />
+  <a href="https://github.com/gofiber/fiber/pull/5128"><img src="./assets/oss/fiber-5128.svg" width="100%" alt="gofiber/fiber #5128 merged: fix: stop services when one fails" /></a><br />
+  <a href="https://github.com/gofiber/fiber/pull/5127"><img src="./assets/oss/fiber-5127.svg" width="100%" alt="gofiber/fiber #5127 merged: fix: routes for mixed-case custom methods" /></a><br />
+  <a href="https://github.com/gofiber/fiber/pull/5129"><img src="./assets/oss/fiber-5129.svg" width="100%" alt="gofiber/fiber #5129 merged: fix(basicauth): 401 for non-Basic schemes" /></a><br />
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7721"><img src="./assets/oss/3x-ui-7721.svg" width="100%" alt="MHSanaei/3x-ui #7721 merged: fix(settings): refuse non-local listen IP" /></a><br />
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7729"><img src="./assets/oss/3x-ui-7729.svg" width="100%" alt="MHSanaei/3x-ui #7729 merged: fix(settings): refuse unroutable sub paths" /></a><br />
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7728"><img src="./assets/oss/3x-ui-7728.svg" width="100%" alt="MHSanaei/3x-ui #7728 merged: fix(cli): refuse a port outside 1-65535" /></a><br />
+  <a href="https://github.com/MHSanaei/3x-ui/pull/7703"><img src="./assets/oss/3x-ui-7703.svg" width="100%" alt="MHSanaei/3x-ui #7703 merged: fix(vless): live users keep testseed" /></a><br />
   <a href="https://github.com/MHSanaei/3x-ui/pull/7672"><img src="./assets/oss/3x-ui-7672.svg" width="100%" alt="MHSanaei/3x-ui #7672 merged: perf(db): drop two unused HWID indexes" /></a><br />
   <a href="https://github.com/MHSanaei/3x-ui/pull/7673"><img src="./assets/oss/3x-ui-7673.svg" width="100%" alt="MHSanaei/3x-ui #7673 merged: fix(sub): remove broken Sing-box import" /></a><br />
   <a href="https://github.com/FlowiseAI/Flowise/pull/4729"><img src="./assets/oss/Flowise-4729.svg" width="100%" alt="FlowiseAI/Flowise #4729 merged: fix: readable disabled tags in dark mode" /></a>
